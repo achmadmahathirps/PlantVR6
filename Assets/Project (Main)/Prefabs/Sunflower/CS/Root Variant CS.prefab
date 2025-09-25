@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &595413071183279054
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2255482755024384892, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2255482755024384892, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f712e7f16aae8a94ebf6dbe7773cceb2, type: 2}
+    - target: {fileID: 3484095243343503076, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_Name
+      value: SliceCollider (Dikotil)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3824124280559895550, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_Name
+      value: Root Variant CS
+      objectReference: {fileID: 0}
+    - target: {fileID: 5240769171535869865, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: plantSample
+      value: 
+      objectReference: {fileID: 3264753396015289934, guid: c512b2ba8c9460c47bf4f70aa016d6da, type: 3}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553662759949434090, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7065272696111328978, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: m_Renderer
+      value: 
+      objectReference: {fileID: 1661336321253146802}
+    - target: {fileID: 9117354822771670021, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+      propertyPath: plantSample
+      value: 
+      objectReference: {fileID: 6530558900777109669, guid: 10f5dde5589f51c4b90a4d1380311a4d, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+--- !u!23 &1661336321253146802 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2255482755024384892, guid: 362feadfadf09da45a93be5037e0be34, type: 3}
+  m_PrefabInstance: {fileID: 595413071183279054}
+  m_PrefabAsset: {fileID: 0}
